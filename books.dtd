@@ -1,0 +1,8 @@
+<!ELEMENT catalog (book+)>
+
+<!ELEMENT book (title, author, price, image)>
+
+
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT price (#PCDATA)>

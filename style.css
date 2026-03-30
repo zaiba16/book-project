@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+    background: #00b894;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.navbar button {
+    padding: 8px 15px;
+    border: none;
+    background: white;
+    cursor: pointer;
+}
+
+/* Layout */
+.main {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #ffffff;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar p {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.sidebar p:hover {
+    background: #eee;
+}
+
+/* Books */
+.book-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+/* Book Card */
+.book-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+    width: 120px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.book-card h4 {
+    margin: 10px 0;
+}
+
+.book-card p {
+    color: gray;
+}
+
+.book-card button {
+    background: #00b894;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+/* Auth Pages */
+.auth-body {
+    background: linear-gradient(to right, #16a085, #2ecc71);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+.auth-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 10px;
+    background: #16a085;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-container a {
+    color: #16a085;
+}

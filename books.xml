@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE catalog SYSTEM "books.dtd">
+
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<catalog>
+
+    <book>
+        <title>Harry Potter</title>
+        <author>J.K. Rowling</author>
+        <price>500</price>
+        <image>images/harry.jpg</image>
+    </book>
+
+    <book>
+        <title>The Alchemist</title>
+        <author>Paulo Coelho</author>
+        <price>300</price>
+        <image>images/alchemist.webp</image>
+    </book>
+
+    <book>
+        <title>Rich Dad Poor Dad</title>
+        <author>Robert Kiyosaki</author>
+        <price>400</price>
+        <image>images/richdad.jpg</image>
+    </book>
+
+</catalog>
